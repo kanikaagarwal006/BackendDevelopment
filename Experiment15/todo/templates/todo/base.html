@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{% block title %}To-Do Application{% endblock %}</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'todo/style.css' %}">
+</head>
+<body>
+    {% include 'todo/header.html' %}
+    {% block content %}{% endblock %}
+</body>
+</html>

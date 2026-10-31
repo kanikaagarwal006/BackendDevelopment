@@ -19,3 +19,12 @@ fastapi-venv/
 __pycache__/
 **/__pycache__/
 *.pyc
+student_system/lecture28.png
+student_system/lecture28_1.png
+Experiment15/venv/
+# Python generated files
+__pycache__/
+*.py[cod]
+
+# Local Django database
+Experiment15/db.sqlite3
