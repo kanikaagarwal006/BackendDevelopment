@@ -1,32 +1,53 @@
+# Node.js dependencies
 node_modules/
 **/node_modules/
 
+# Python virtual environments
 venv/
 **/venv/
+.venv/
+**/.venv/
+day3/bin/
+day3/include/
+day3/lib/
+day3/pyvenv.cfg
 
-.DS_Store
-
-Experiment12B/node_modules
-
-todo-app/.env
-
-!fastapi-venv/main.py
-fastapi-venv/
-
-/package.json
-/package-lock.json
-
+# Python cache and generated files
 __pycache__/
 **/__pycache__/
-*.pyc
-student_system/lecture28.png
-student_system/lecture28_1.png
-Experiment15/venv/
-# Python generated files
-__pycache__/
 *.py[cod]
+*.pyo
 
-# Local Django database
+# Operating system files
+.DS_Store
+
+# Environment variables
+.env
+.env.*
+!.env.example
+todo-app/.env
+
+# Package files (root only)
+# Keep package.json and package-lock.json in project folders
+
+# SQLite databases
 Experiment15/db.sqlite3
+student_system/db.sqlite3
+
+# IDE settings
+.idea/
+
+# Logs
+*.log
+
+
+# Docker-related folders
 database-docker/
 docker-lab/
+
+# Experiment virtual environments
+Experiment15/venv/
+
+# Ignore root-level npm files only
+/package.json
+/package-lock.json
